@@ -49,8 +49,11 @@
        border-radius:14px;padding:10px 16px;color:#fff;background:var(--pink);box-shadow:0 4px 0 var(--pinkd)}
   .btn.green{background:var(--leaf);box-shadow:0 4px 0 var(--leafd)}
   .btn:active{transform:translateY(2px)}
-  .support{display:block;margin-top:26px;text-decoration:none;font-family:"Fredoka",sans-serif;font-weight:600;font-size:17px;
-           border-radius:16px;padding:14px 18px;color:var(--ink);background:#fff;box-shadow:0 4px 0 var(--line)}
+  .mail{color:var(--leafd);font-weight:700;font-size:15px;overflow-wrap:anywhere}
+  .game h3{font-family:"Fredoka",sans-serif;font-weight:600;font-size:18px;margin-top:22px}
+  details{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+  summary{cursor:pointer;font-weight:700;font-size:15px;line-height:1.4}
+  details p{color:var(--soft);font-size:15px;line-height:1.55;margin-top:6px}
   footer{position:relative;z-index:1;margin-top:auto;padding-top:36px;color:#a39d95;font-size:13px;text-align:center}
   @media (max-width:420px){ .icon{flex-basis:80px;width:80px;height:80px} .game h2{font-size:24px} }
 </style>
@@ -80,7 +83,7 @@
       <li><span class="dot" style="background:#4aa3ff"></span><span data-i="lw_f3"><b>Sfida di Atlas</b> ogni giorno e <b>Traffico Infinito</b> con classifica</span></li>
     </ul>
     <div class="row">
-      <span class="soon" data-i="soon">Presto su Google Play</span>
+      <span class="soon" data-i="soon">Presto su App Store e Google Play</span>
       <a class="btn" href="https://gameappprivacy.github.io/lineworld/" data-i="privacy">Privacy policy</a>
     </div>
   </section>
@@ -101,12 +104,26 @@
       <li><span class="dot" style="background:#c9a7f0"></span><span data-i="fs_f3"><b>Traguardi</b> da completare e <b>classifica di sempre</b></span></li>
     </ul>
     <div class="row">
-      <span class="soon" data-i="soon">Presto su Google Play</span>
+      <span class="soon" data-i="soon">Presto su App Store e Google Play</span>
       <a class="btn green" href="https://gameappprivacy.github.io/FloraSort/" data-i="privacy">Privacy policy</a>
     </div>
   </section>
 
-  <a class="support" href="mailto:gameapp.support@gmail.com" data-i="support">Assistenza: gameapp.support@gmail.com</a>
+  <!-- Assistenza (usata come URL di supporto negli store) -->
+  <section class="game" id="support">
+    <h2 data-i="sup_t">Assistenza</h2>
+    <p class="desc" data-i="sup_d">Ti serve aiuto con uno dei nostri giochi o hai un'idea? Scrivici indicando il gioco, il modello del telefono e il livello a cui sei arrivato.</p>
+    <div class="row">
+      <a class="btn green" href="mailto:gameapp.support@gmail.com" data-i="sup_b">Scrivici un'email</a>
+      <a class="mail" href="mailto:gameapp.support@gmail.com">gameapp.support@gmail.com</a>
+    </div>
+    <h3 data-i="faq_t">Domande frequenti su Flora Sort</h3>
+    <details><summary data-i="q1">Ho perso i progressi</summary><p data-i="a1">I progressi sono salvati sul tuo dispositivo. Se disinstalli il gioco o cambi telefono, si riparte dall'inizio.</p></details>
+    <details><summary data-i="q2">Un video con premio non parte</summary><p data-i="a2">I video richiedono internet e a volte non ce ne sono disponibili. Riprova dopo qualche minuto.</p></details>
+    <details><summary data-i="q3">Come cambio nickname o avatar?</summary><p data-i="a3">Tocca l'avatar in alto a sinistra nella Home.</p></details>
+    <details><summary data-i="q4">Come cancello i miei dati della classifica?</summary><p data-i="a4">Apri Impostazioni e tocca "Cancella i dati della classifica". Puoi anche scriverci il tuo nickname: li cancelliamo entro 30 giorni.</p></details>
+    <details><summary data-i="q5">Come spengo le statistiche o cambio le scelte sugli annunci?</summary><p data-i="a5">Apri Impostazioni: trovi entrambe le voci nella parte Privacy.</p></details>
+  </section>
 </main>
 <footer>© 2026 CGames Now · Line World · Flora Sort</footer>
 
@@ -121,7 +138,8 @@
         fs_desc:"Un puzzle rilassante: sposta le piantine tra le aiuole e riempi ogni cesto con cinque piantine uguali. Pensa alla mossa giusta e libera tutto il giardino.",
         fs_f1:"<b>Centinaia di livelli</b> sempre più ricchi di sorprese",fs_f2:"<b>Il tuo orto</b>: semina, raccogli e ottieni potenziamenti",
         fs_f3:"<b>Traguardi</b> da completare e <b>classifica di sempre</b>",
-        soon:"Presto su Google Play",privacy:"Privacy policy",support:"Assistenza: gameapp.support@gmail.com"},
+        soon:"Presto su App Store e Google Play",privacy:"Privacy policy",
+        "sup_t": "Assistenza", "sup_d": "Ti serve aiuto con uno dei nostri giochi o hai un'idea? Scrivici indicando il gioco, il modello del telefono e il livello a cui sei arrivato.", "sup_b": "Scrivici un'email", "faq_t": "Domande frequenti su Flora Sort", "q1": "Ho perso i progressi", "a1": "I progressi sono salvati sul tuo dispositivo. Se disinstalli il gioco o cambi telefono, si riparte dall'inizio.", "q2": "Un video con premio non parte", "a2": "I video richiedono internet e a volte non ce ne sono disponibili. Riprova dopo qualche minuto.", "q3": "Come cambio nickname o avatar?", "a3": "Tocca l'avatar in alto a sinistra nella Home.", "q4": "Come cancello i miei dati della classifica?", "a4": "Apri Impostazioni e tocca \"Cancella i dati della classifica\". Puoi anche scriverci il tuo nickname: li cancelliamo entro 30 giorni.", "q5": "Come spengo le statistiche o cambio le scelte sugli annunci?", "a5": "Apri Impostazioni: trovi entrambe le voci nella parte Privacy."},
     en:{tag:"Relaxing puzzle games for the whole family.",
         lw_tag:"Connect the twin vehicles and travel the world with Noah and Zoe.",
         lw_desc:"A relaxing puzzle: draw roads to join every vehicle with its twin, without crossings, filling the whole grid.",
@@ -131,7 +149,8 @@
         fs_desc:"A relaxing puzzle: move the plants between the flower beds and fill every basket with five matching plants. Find the right move and clear the whole garden.",
         fs_f1:"<b>Hundreds of levels</b> full of new surprises",fs_f2:"<b>Your garden</b>: sow, harvest and earn boosters",
         fs_f3:"<b>Milestones</b> to complete and an <b>all-time leaderboard</b>",
-        soon:"Coming soon to Google Play",privacy:"Privacy policy",support:"Support: gameapp.support@gmail.com"}
+        soon:"Coming soon to the App Store and Google Play",privacy:"Privacy policy",
+        "sup_t": "Support", "sup_d": "Need help with one of our games, or have an idea for us? Write to us with the name of the game, your phone model and the level you are playing.", "sup_b": "Email us", "faq_t": "Flora Sort: common questions", "q1": "I lost my progress", "a1": "Progress is saved on your device. If you uninstall the game or change phone, it starts from the beginning.", "q2": "A reward video does not start", "a2": "Videos need an internet connection, and sometimes none is available. Please try again after a few minutes.", "q3": "How do I change my nickname or avatar?", "a3": "Tap the avatar at the top left of the Home screen.", "q4": "How do I delete my leaderboard data?", "a4": "Open Settings and tap the option to delete your leaderboard data. You can also email us your nickname and we will delete it within 30 days.", "q5": "How do I turn off the statistics or change my ad choices?", "a5": "Open Settings: you will find both options in the Privacy section."}
   };
   function setLang(l){
     var t=T[l]||T.en; document.documentElement.lang=l;
